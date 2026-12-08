@@ -11,6 +11,7 @@
 
 ### END GLOBAL CONFIGURATION
 
+LATEXMLPOST = sh ./trace-latexmlpost.sh
 include bookml/bookml.mk
 
 ### LOCAL CONFIGURATION
