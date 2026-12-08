@@ -1151,397 +1151,397 @@ where $\myvec{a}$ is the position vector of a point on the plane, and $\myvec{n}
 \item Crossing points of lines and planes can be found by equating the expressions for $\myvec{r}$.
 \end{recap}
 
-% \subsection{Triple products}
-% \label{sec:triple_prod}
+\subsection{Triple products}
+\label{sec:triple_prod}
 
-% \subsubsection{The scalar triple product}
+\subsubsection{The scalar triple product}
 
-% \begin{learningoutcomes}
-% \item Calculate the different products of three vectors
-% \item Find the volume of a parallelepiped based on the vectors of three edges
-% \end{learningoutcomes}
+\begin{learningoutcomes}
+\item Calculate the different products of three vectors
+\item Find the volume of a parallelepiped based on the vectors of three edges
+\end{learningoutcomes}
 
-% The result of the vector product, \emph{e.g.} $\myvec{b}\times\myvec{c}$, is also a vector. Therefore, scalar and vector products can be applied to it.
+The result of the vector product, \emph{e.g.} $\myvec{b}\times\myvec{c}$, is also a vector. Therefore, scalar and vector products can be applied to it.
 
-% When the scalar product is applied, the result is called the scalar triple product
-% \[
-% \myvec{a}\boldsymbol{\cdot}(\myvec{b}\times\myvec{c}).
-% \]
+When the scalar product is applied, the result is called the scalar triple product
+\[
+\myvec{a}\boldsymbol{\cdot}(\myvec{b}\times\myvec{c}).
+\]
 
-% Two equivalent ways to calculate $\myvec{a}\boldsymbol{\cdot}(\myvec{b}\times\myvec{c})$ are:
-% \begin{itemize}
-% \item Evaluate $\myvec{b}\times\myvec{c}$ then take the scalar product with $\myvec{a}$.
-% \item Evaluate the determinant
-% \begin{equation}
-%     \myvec{a}\boldsymbol{\cdot}(\myvec{b}\times\myvec{c})
-%     =
-%     \begin{vmatrix}
-%     a_x&a_y&a_z\\
-%     b_x&b_y&b_z\\
-%     c_x&c_y&c_z
-%     \end{vmatrix}.    
-% \end{equation}
-% \end{itemize}
+Two equivalent ways to calculate $\myvec{a}\boldsymbol{\cdot}(\myvec{b}\times\myvec{c})$ are:
+\begin{itemize}
+\item Evaluate $\myvec{b}\times\myvec{c}$ then take the scalar product with $\myvec{a}$.
+\item Evaluate the determinant
+\begin{equation}
+    \myvec{a}\boldsymbol{\cdot}(\myvec{b}\times\myvec{c})
+    =
+    \begin{vmatrix}
+    a_x&a_y&a_z\\
+    b_x&b_y&b_z\\
+    c_x&c_y&c_z
+    \end{vmatrix}.    
+\end{equation}
+\end{itemize}
 
-% \begin{example}[Lecture]
-% If
-% \[
-% \myvec{a}=2\myvec{i}+2\myvec{j}-\myvec{k},
-% \qquad
-% \myvec{b}=-\myvec{i}+5\myvec{k},
-% \qquad
-% \myvec{c}=6\myvec{i}-\myvec{j},
-% \]
-% find $\myvec{a}\boldsymbol{\cdot}(\myvec{b}\times\myvec{c})$:
-% \begin{itemize}
-% \item By finding $\myvec{b}\times\myvec{c}$ as an intermediate stage
-% \item Using the determinant method
-% \end{itemize}
-% \end{example}
+\begin{example}[Lecture]
+If
+\[
+\myvec{a}=2\myvec{i}+2\myvec{j}-\myvec{k},
+\qquad
+\myvec{b}=-\myvec{i}+5\myvec{k},
+\qquad
+\myvec{c}=6\myvec{i}-\myvec{j},
+\]
+find $\myvec{a}\boldsymbol{\cdot}(\myvec{b}\times\myvec{c})$:
+\begin{itemize}
+\item By finding $\myvec{b}\times\myvec{c}$ as an intermediate stage
+\item Using the determinant method
+\end{itemize}
+\end{example}
 
-% \begin{solution}
-% a)
-% \[
-% \myvec{b}\times\myvec{c}
-% =\begin{vmatrix}\myvec{i}&\myvec{j}&\myvec{k}\\-1&0&5\\6&-1&0\end{vmatrix}
-% =\blank{(0-(-5))\myvec{i}+(30-0)\myvec{j}+(1-0)\myvec{k}=5\myvec{i}+30\myvec{j}+\myvec{k}}
-% \]
-% Therefore
-% \[
-% \myvec{a}\cdot(\myvec{b}\times\myvec{c})
-% =\blank{(2\myvec{i}+2\myvec{j}-\myvec{k})\cdot(5\myvec{i}+30\myvec{j}+\myvec{k})=10+60-1=69}
-% \]
-% \begin{align*}
-%     \myvec{a}\cdot(\myvec{b}\times\myvec{c})
-% &=\begin{vmatrix}2&2&-1\\-1&0&5\\6&-1&0\end{vmatrix}\\
-% &=\blank{2(0-(-5))+2(30-0)-1(1-0)=10+60-1=69}
-% \end{align*}
-% \end{solution}
+\begin{solution}
+a)
+\[
+\myvec{b}\times\myvec{c}
+=\begin{vmatrix}\myvec{i}&\myvec{j}&\myvec{k}\\-1&0&5\\6&-1&0\end{vmatrix}
+=\blank{(0-(-5))\myvec{i}+(30-0)\myvec{j}+(1-0)\myvec{k}=5\myvec{i}+30\myvec{j}+\myvec{k}}
+\]
+Therefore
+\[
+\myvec{a}\cdot(\myvec{b}\times\myvec{c})
+=\blank{(2\myvec{i}+2\myvec{j}-\myvec{k})\cdot(5\myvec{i}+30\myvec{j}+\myvec{k})=10+60-1=69}
+\]
+\begin{align*}
+    \myvec{a}\cdot(\myvec{b}\times\myvec{c})
+&=\begin{vmatrix}2&2&-1\\-1&0&5\\6&-1&0\end{vmatrix}\\
+&=\blank{2(0-(-5))+2(30-0)-1(1-0)=10+60-1=69}
+\end{align*}
+\end{solution}
 
-% \textbf{Volume of Parallelepiped.} A parallelepiped is a solid shape with six faces that are parallelogram. If we define the vectors along the edges as $\myvec{a}$, $\myvec{b}$, and $\myvec{c}$, as shown in figure \ref{fig:parallelepiped}, then the area of the base is
-% \[
-% \left\lvert\myvec{b}\times\myvec{c}\right\rvert.
-% \]
-% The height is $\lvert\myvec{a}\rvert\cos\theta$, where $\theta$ is the angle between $\myvec{a}$ and $\myvec{b}\times\myvec{c}$. So, the volume is
-% \begin{equation}
-%     \lvert\myvec{a}\rvert
-%     \left\lvert\myvec{b}\times\myvec{c}\right\rvert
-%     \left\lvert\cos\theta\right\rvert
-%     =
-%     \left\lvert\myvec{a}\boldsymbol{\cdot}(\myvec{b}\times\myvec{c})\right\rvert.
-% \end{equation}
-% \begin{figure}
-%     \centering
-%     \includegraphics[width=0.7\linewidth]{Figures/Section4/46a_parallelepiped.png}
-%     \hspace{30mm}
-%     \caption{Sketch of the parallelepiped defined by the vectors $\myvec{a}$, $\myvec{b}$, and $\myvec{c}$.}
-%     \label{fig:parallelepiped}
-% \end{figure}
+\textbf{Volume of Parallelepiped.} A parallelepiped is a solid shape with six faces that are parallelogram. If we define the vectors along the edges as $\myvec{a}$, $\myvec{b}$, and $\myvec{c}$, as shown in figure \ref{fig:parallelepiped}, then the area of the base is
+\[
+\left\lvert\myvec{b}\times\myvec{c}\right\rvert.
+\]
+The height is $\lvert\myvec{a}\rvert\cos\theta$, where $\theta$ is the angle between $\myvec{a}$ and $\myvec{b}\times\myvec{c}$. So, the volume is
+\begin{equation}
+    \lvert\myvec{a}\rvert
+    \left\lvert\myvec{b}\times\myvec{c}\right\rvert
+    \left\lvert\cos\theta\right\rvert
+    =
+    \left\lvert\myvec{a}\boldsymbol{\cdot}(\myvec{b}\times\myvec{c})\right\rvert.
+\end{equation}
+\begin{figure}
+    \centering
+    \includegraphics[width=0.7\linewidth]{Figures/Section4/46a_parallelepiped.png}
+    \hspace{30mm}
+    \caption{Sketch of the parallelepiped defined by the vectors $\myvec{a}$, $\myvec{b}$, and $\myvec{c}$.}
+    \label{fig:parallelepiped}
+\end{figure}
 
-% \begin{example}[Video]
-% The primitive unit cell of tungsten (shown in orange below) is defined by the vectors
-% \[
-% \myvec{u}=\frac{a}{2}(-\myvec{i}+\myvec{j}+\myvec{k}),
-% \]
-% \[
-% \myvec{v}=\frac{a}{2}(\myvec{i}-\myvec{j}+\myvec{k}),
-% \]
-% \[
-% \myvec{w}=\frac{a}{2}(\myvec{i}+\myvec{j}-\myvec{k}),
-% \]
-% where $a\approx3.17\,[\text{\AA}]$. Calculate the volume of the primitive unit cell to 3 significant figures. Is there an equivalent primitive unit cell that makes the calculation easier?
-% \begin{center}
-%     \iflatexml
-%         \<div id="bcc-primitive-widget">\</div>
-%         %\<script src="bmluser/bcc-primitive-plotly-widget.js">\</script>
-%     \else
-%         \includegraphics[width=0.6\textwidth]{Figures/Section4/Ex462_bcc.png}
-%     \fi
-% \end{center}
-% \end{example}
+\begin{example}[Video]
+The primitive unit cell of tungsten (shown in orange below) is defined by the vectors
+\[
+\myvec{u}=\frac{a}{2}(-\myvec{i}+\myvec{j}+\myvec{k}),
+\]
+\[
+\myvec{v}=\frac{a}{2}(\myvec{i}-\myvec{j}+\myvec{k}),
+\]
+\[
+\myvec{w}=\frac{a}{2}(\myvec{i}+\myvec{j}-\myvec{k}),
+\]
+where $a\approx3.17\,[\text{\AA}]$. Calculate the volume of the primitive unit cell to 3 significant figures. Is there an equivalent primitive unit cell that makes the calculation easier?
+\begin{center}
+    \iflatexml
+        \<div id="bcc-primitive-widget">\</div>
+        %\<script src="bmluser/bcc-primitive-plotly-widget.js">\</script>
+    \else
+        \includegraphics[width=0.6\textwidth]{Figures/Section4/Ex462_bcc.png}
+    \fi
+\end{center}
+\end{example}
 
-% \begin{solution}
-% \begin{align*}
-% \myvec{u}\boldsymbol{\cdot}(\myvec{v}\times\myvec{w})
-% &=
-% \blank{\frac{a^3}{8}
-% \begin{vmatrix}
-% -1&1&1\\
-% 1&-1&1\\
-% 1&1&-1
-% \end{vmatrix}}\\
-% &=\blank{\frac{a^3}{8}(-1+1+1+1+1+1)
-% =\frac{a^3}{2}}\\
-% &\blank{\approx15.9\;[\text{\AA}^3].}
-% \end{align*}
+\begin{solution}
+\begin{align*}
+\myvec{u}\boldsymbol{\cdot}(\myvec{v}\times\myvec{w})
+&=
+\blank{\frac{a^3}{8}
+\begin{vmatrix}
+-1&1&1\\
+1&-1&1\\
+1&1&-1
+\end{vmatrix}}\\
+&=\blank{\frac{a^3}{8}(-1+1+1+1+1+1)
+=\frac{a^3}{2}}\\
+&\blank{\approx15.9\;[\text{\AA}^3].}
+\end{align*}
 
-% We could also choose the primitive unit cell defined by
-% \[
-% \myvec{u}=\blank{a\myvec{i}},
-% \qquad
-% \myvec{v}=\blank{a\myvec{j}},
-% \qquad
-% \myvec{w}=\blank{\frac{a}{2}(\myvec{i}+\myvec{j}+\myvec{k})},
-% \]
-% which has the same volume and is sketched in the figure below.
-% \begin{center}
-%     \iflatexml
-%         \<div id="bcc-alternative-widget">\</div>
-%         %\<script src="bmluser/bcc-alternative-plotly-widget.js">\</script>
-%     \else
-%         \includegraphics[width=0.6\textwidth]{Figures/Section4/Ex462_bcc_alt.png}
-%     \fi
-% \end{center}
-% \end{solution}
+We could also choose the primitive unit cell defined by
+\[
+\myvec{u}=\blank{a\myvec{i}},
+\qquad
+\myvec{v}=\blank{a\myvec{j}},
+\qquad
+\myvec{w}=\blank{\frac{a}{2}(\myvec{i}+\myvec{j}+\myvec{k})},
+\]
+which has the same volume and is sketched in the figure below.
+\begin{center}
+    \iflatexml
+        \<div id="bcc-alternative-widget">\</div>
+        %\<script src="bmluser/bcc-alternative-plotly-widget.js">\</script>
+    \else
+        \includegraphics[width=0.6\textwidth]{Figures/Section4/Ex462_bcc_alt.png}
+    \fi
+\end{center}
+\end{solution}
 
-% \textbf{Properties of the scalar triple product.} Note that $\myvec{a}\boldsymbol{\cdot}(\myvec{b}\times\myvec{c})
-% =(\myvec{a}\times\myvec{b})\boldsymbol{\cdot}\myvec{c}$.
-% Both can be denoted as $[\myvec{a},\myvec{b},\myvec{c}]$
+\textbf{Properties of the scalar triple product.} Note that $\myvec{a}\boldsymbol{\cdot}(\myvec{b}\times\myvec{c})
+=(\myvec{a}\times\myvec{b})\boldsymbol{\cdot}\myvec{c}$.
+Both can be denoted as $[\myvec{a},\myvec{b},\myvec{c}]$
 
-% The order of vectors can be cycled without changing the result
-% \begin{equation}
-%     [\myvec{a},\myvec{b},\myvec{c}]
-% =[\myvec{c},\myvec{a},\myvec{b}]
-% =[\myvec{b},\myvec{c},\myvec{a}].
-% \end{equation}
-% Changing the order changes the sign
-% \begin{equation}
-%     [\myvec{a},\myvec{c},\myvec{b}]
-% =[\myvec{b},\myvec{a},\myvec{c}]
-% =[\myvec{c},\myvec{b},\myvec{a}]
-% =-[\myvec{a},\myvec{b},\myvec{c}].
-% \end{equation}
+The order of vectors can be cycled without changing the result
+\begin{equation}
+    [\myvec{a},\myvec{b},\myvec{c}]
+=[\myvec{c},\myvec{a},\myvec{b}]
+=[\myvec{b},\myvec{c},\myvec{a}].
+\end{equation}
+Changing the order changes the sign
+\begin{equation}
+    [\myvec{a},\myvec{c},\myvec{b}]
+=[\myvec{b},\myvec{a},\myvec{c}]
+=[\myvec{c},\myvec{b},\myvec{a}]
+=-[\myvec{a},\myvec{b},\myvec{c}].
+\end{equation}
 
-% \begin{example}[DIY]
-% Show that
-% \[
-% [\myvec{a},\myvec{a},\myvec{b}]=0
-% \]
-% for any $\myvec{a}$ and $\myvec{b}$.
-% \end{example}
+\begin{example}[DIY]
+Show that
+\[
+[\myvec{a},\myvec{a},\myvec{b}]=0
+\]
+for any $\myvec{a}$ and $\myvec{b}$.
+\end{example}
 
-% \begin{blanksol}
-% \[
-% [\myvec{a},\myvec{a},\myvec{b}]
-% =\myvec{a}\boldsymbol{\cdot}(\myvec{a}\times\myvec{b}).
-% \]
+\begin{blanksol}
+\[
+[\myvec{a},\myvec{a},\myvec{b}]
+=\myvec{a}\boldsymbol{\cdot}(\myvec{a}\times\myvec{b}).
+\]
 
-% $\myvec{v}=\myvec{a}\times\myvec{b}$ is perpendicular to $\myvec{a}$ (i.e. angle between is $\theta=\pi/2$), therefore
-% \[
-% \myvec{a}\boldsymbol{\cdot}\myvec{v}
-% =\lvert\myvec{a}\rvert\lvert\myvec{v}\rvert\cos\theta=0.
-% \]
+$\myvec{v}=\myvec{a}\times\myvec{b}$ is perpendicular to $\myvec{a}$ (i.e. angle between is $\theta=\pi/2$), therefore
+\[
+\myvec{a}\boldsymbol{\cdot}\myvec{v}
+=\lvert\myvec{a}\rvert\lvert\myvec{v}\rvert\cos\theta=0.
+\]
 
-% Alternatively, by the cyclic property
-% \[
-% \myvec{a}\boldsymbol{\cdot}(\myvec{a}\times\myvec{b})
-% =\myvec{b}\boldsymbol{\cdot}(\myvec{a}\times\myvec{a})=0
-% \]
-% since
-% \[
-% \myvec{a}\times\myvec{a}=\myvec{0}.
-% \]
-% \end{blanksol}
+Alternatively, by the cyclic property
+\[
+\myvec{a}\boldsymbol{\cdot}(\myvec{a}\times\myvec{b})
+=\myvec{b}\boldsymbol{\cdot}(\myvec{a}\times\myvec{a})=0
+\]
+since
+\[
+\myvec{a}\times\myvec{a}=\myvec{0}.
+\]
+\end{blanksol}
 
-% A scalar triple product of zero implies that the three vectors are coplanar \emph{i.e.} in the same plane. It follows that if any two vectors in the product are the same, then the scalar triple product is zero. For example,
-% \begin{equation}
-%     [\myvec{a},\myvec{b},\myvec{b}]=0.
-% \end{equation}
+A scalar triple product of zero implies that the three vectors are coplanar \emph{i.e.} in the same plane. It follows that if any two vectors in the product are the same, then the scalar triple product is zero. For example,
+\begin{equation}
+    [\myvec{a},\myvec{b},\myvec{b}]=0.
+\end{equation}
 
-% \subsubsection{The vector triple product}
+\subsubsection{The vector triple product}
 
-% Applying the vector product to a vector product gives the vector triple product
-% \[
-% \myvec{a}\times(\myvec{b}\times\myvec{c}).
-% \]
-% A useful result i
-% \begin{equation}
-% \label{eq:tripcross}
-%     \myvec{a}\times(\myvec{b}\times\myvec{c})
-% =(\myvec{a}\boldsymbol{\cdot}\myvec{c})\myvec{b}
-% -(\myvec{a}\boldsymbol{\cdot}\myvec{b})\myvec{c}.
-% \end{equation}
-% Also, note the placement of the parentheses matters
-% \begin{equation}
-% \label{eq:tripcross2}
-% (\myvec{a}\times\myvec{b})\times\myvec{c}
-% =(\myvec{a}\boldsymbol{\cdot}\myvec{c})\myvec{b}
-% -(\myvec{b}\boldsymbol{\cdot}\myvec{c})\myvec{a}.
-% \end{equation}
+Applying the vector product to a vector product gives the vector triple product
+\[
+\myvec{a}\times(\myvec{b}\times\myvec{c}).
+\]
+A useful result i
+\begin{equation}
+\label{eq:tripcross}
+    \myvec{a}\times(\myvec{b}\times\myvec{c})
+=(\myvec{a}\boldsymbol{\cdot}\myvec{c})\myvec{b}
+-(\myvec{a}\boldsymbol{\cdot}\myvec{b})\myvec{c}.
+\end{equation}
+Also, note the placement of the parentheses matters
+\begin{equation}
+\label{eq:tripcross2}
+(\myvec{a}\times\myvec{b})\times\myvec{c}
+=(\myvec{a}\boldsymbol{\cdot}\myvec{c})\myvec{b}
+-(\myvec{b}\boldsymbol{\cdot}\myvec{c})\myvec{a}.
+\end{equation}
 
-% \begin{example}[Lecture]
-% Calculate the vector triple product
-% \[
-% (\myvec{a}\times\myvec{b})\times\myvec{c},
-% \]
-% where
-% \[
-% \myvec{a}=2\myvec{i}+2\myvec{j}-\myvec{k},
-% \]
-% \[
-% \myvec{b}=-\myvec{i}+5\myvec{k},
-% \]
-% \[
-% \myvec{c}=6\myvec{i}-\myvec{j}.
-% \]
-% \end{example}
+\begin{example}[Lecture]
+Calculate the vector triple product
+\[
+(\myvec{a}\times\myvec{b})\times\myvec{c},
+\]
+where
+\[
+\myvec{a}=2\myvec{i}+2\myvec{j}-\myvec{k},
+\]
+\[
+\myvec{b}=-\myvec{i}+5\myvec{k},
+\]
+\[
+\myvec{c}=6\myvec{i}-\myvec{j}.
+\]
+\end{example}
 
-% \begin{solution}
-% Use the identity in equation \eqref{eq:tripcross2}
-% \[
-% (\myvec{a}\times\myvec{b})\times\myvec{c}
-% =(\myvec{a}\boldsymbol{\cdot}\myvec{c})\myvec{b}
-% -(\myvec{b}\boldsymbol{\cdot}\myvec{c})\myvec{a}.
-% \]
-% Calculate the scalar products
-% \begin{align*}
-% \myvec{a}\boldsymbol{\cdot}\myvec{c}
-% &=\blank{2\times6+(2\times-1)+(-1\times0)=10},\\
-% \myvec{b}\boldsymbol{\cdot}\myvec{c}
-% &=\blank{-1\times6+0\times-1+5\times0=-6}.
-% \end{align*}
+\begin{solution}
+Use the identity in equation \eqref{eq:tripcross2}
+\[
+(\myvec{a}\times\myvec{b})\times\myvec{c}
+=(\myvec{a}\boldsymbol{\cdot}\myvec{c})\myvec{b}
+-(\myvec{b}\boldsymbol{\cdot}\myvec{c})\myvec{a}.
+\]
+Calculate the scalar products
+\begin{align*}
+\myvec{a}\boldsymbol{\cdot}\myvec{c}
+&=\blank{2\times6+(2\times-1)+(-1\times0)=10},\\
+\myvec{b}\boldsymbol{\cdot}\myvec{c}
+&=\blank{-1\times6+0\times-1+5\times0=-6}.
+\end{align*}
 
-% So,
-% \begin{align*}
-% (\myvec{a}\times\myvec{b})\times\myvec{c}
-% &=\blank{10\myvec{b}+6\myvec{a}}\\
-% &=\blank{(-10+12)\myvec{i}+12\myvec{j}+(50-6)\myvec{k}}
-% &=\blank{2\myvec{i}+12\myvec{j}+44\myvec{k}.}
-% \end{align*}
-% \end{solution}
+So,
+\begin{align*}
+(\myvec{a}\times\myvec{b})\times\myvec{c}
+&=\blank{10\myvec{b}+6\myvec{a}}\\
+&=\blank{(-10+12)\myvec{i}+12\myvec{j}+(50-6)\myvec{k}}
+&=\blank{2\myvec{i}+12\myvec{j}+44\myvec{k}.}
+\end{align*}
+\end{solution}
 
-% To show that equation \eqref{eq:tripcross} holds in general, we can expand in component form. Recall,
-% \[
-% \myvec{b}\times\myvec{c}
-% =(b_yc_z-b_zc_y)\myvec{i}
-% +(b_zc_x-b_xc_z)\myvec{j}
-% +(b_xc_y-b_yc_x)\myvec{k}.
-% \]
+To show that equation \eqref{eq:tripcross} holds in general, we can expand in component form. Recall,
+\[
+\myvec{b}\times\myvec{c}
+=(b_yc_z-b_zc_y)\myvec{i}
++(b_zc_x-b_xc_z)\myvec{j}
++(b_xc_y-b_yc_x)\myvec{k}.
+\]
 
-% So,
-% \[
-% \myvec{a}\times(\myvec{b}\times\myvec{c})
-% =
-% \begin{pmatrix}a_x\\a_y\\a_z\end{pmatrix}
-% \times
-% \begin{pmatrix}
-% b_yc_z-b_zc_y\\
-% b_zc_x-b_xc_z\\
-% b_xc_y-b_yc_x
-% \end{pmatrix}.
-% \]
+So,
+\[
+\myvec{a}\times(\myvec{b}\times\myvec{c})
+=
+\begin{pmatrix}a_x\\a_y\\a_z\end{pmatrix}
+\times
+\begin{pmatrix}
+b_yc_z-b_zc_y\\
+b_zc_x-b_xc_z\\
+b_xc_y-b_yc_x
+\end{pmatrix}.
+\]
 
-% The $x$-component of this is
-% \[
-% a_y(b_xc_y-b_yc_x)-a_z(b_zc_x-b_xc_z)
-% \]
-% \[
-% =(a_yc_y+a_zc_z)b_x-(a_yb_y+a_zb_z)c_x.
-% \]
+The $x$-component of this is
+\[
+a_y(b_xc_y-b_yc_x)-a_z(b_zc_x-b_xc_z)
+\]
+\[
+=(a_yc_y+a_zc_z)b_x-(a_yb_y+a_zb_z)c_x.
+\]
 
-% The $x$-component of
-% \[
-% (\myvec{a}\boldsymbol{\cdot}\myvec{c})\myvec{b}
-% -(\myvec{a}\boldsymbol{\cdot}\myvec{b})\myvec{c}
-% \]
-% is
-% \[
-% (a_xc_x+a_yc_y+a_zc_z)b_x
-% -(a_xb_x+a_yb_y+a_zb_z)c_x
-% \]
-% \[
-% =(a_yc_y+a_zc_z)b_x-(a_yb_y+a_zb_z)c_x.
-% \]
+The $x$-component of
+\[
+(\myvec{a}\boldsymbol{\cdot}\myvec{c})\myvec{b}
+-(\myvec{a}\boldsymbol{\cdot}\myvec{b})\myvec{c}
+\]
+is
+\[
+(a_xc_x+a_yc_y+a_zc_z)b_x
+-(a_xb_x+a_yb_y+a_zb_z)c_x
+\]
+\[
+=(a_yc_y+a_zc_z)b_x-(a_yb_y+a_zb_z)c_x.
+\]
 
-% So, we have shown that the $x$-components of
-% \[
-% \myvec{a}\times(\myvec{b}\times\myvec{c})
-% \]
-% and
-% \[
-% (\myvec{a}\boldsymbol{\cdot}\myvec{c})\myvec{b}
-% -(\myvec{a}\boldsymbol{\cdot}\myvec{b})\myvec{c}
-% \]
-% are the same. The same method can be applied to show this holds for the $y$- and $z$-components too.
+So, we have shown that the $x$-components of
+\[
+\myvec{a}\times(\myvec{b}\times\myvec{c})
+\]
+and
+\[
+(\myvec{a}\boldsymbol{\cdot}\myvec{c})\myvec{b}
+-(\myvec{a}\boldsymbol{\cdot}\myvec{b})\myvec{c}
+\]
+are the same. The same method can be applied to show this holds for the $y$- and $z$-components too.
 
-% \begin{example}[Video]
-% Verify the formula
-% \[
-% \myvec{a}\times(\myvec{b}\times\myvec{c})
-% =(\myvec{a}\boldsymbol{\cdot}\myvec{c})\myvec{b}
-% -(\myvec{a}\boldsymbol{\cdot}\myvec{b})\myvec{c}
-% \]
-% for the vectors
-% \[
-% \myvec{a}=3\myvec{i}-2\myvec{j},
-% \qquad
-% \myvec{b}=-\myvec{i}+4\myvec{k},
-% \qquad
-% \myvec{c}=\myvec{i}+\myvec{j}-\myvec{k}.
-% \]
-% \end{example}
+\begin{example}[Video]
+Verify the formula
+\[
+\myvec{a}\times(\myvec{b}\times\myvec{c})
+=(\myvec{a}\boldsymbol{\cdot}\myvec{c})\myvec{b}
+-(\myvec{a}\boldsymbol{\cdot}\myvec{b})\myvec{c}
+\]
+for the vectors
+\[
+\myvec{a}=3\myvec{i}-2\myvec{j},
+\qquad
+\myvec{b}=-\myvec{i}+4\myvec{k},
+\qquad
+\myvec{c}=\myvec{i}+\myvec{j}-\myvec{k}.
+\]
+\end{example}
 
-% \begin{solution}
-% First calculate the vector product 
-% \begin{align*}
-% \myvec{b}\times\myvec{c} &= \begin{vmatrix} \myvec{i} & \myvec{j} & \myvec{k}\\ -1 & 0 & 4\\ 1 & 1 & -1 \end{vmatrix} \\
-% &= \blank{ (0-4)\myvec{i} +(4-1)\myvec{j} +(-1)\myvec{k} = -4\myvec{i}+3\myvec{j}-\myvec{k} }.
-% \end{align*}
-% Then use this to calculate the outer vector product 
-% \begin{align*}
-%     \myvec{a}\times(\myvec{b}\times\myvec{c}) &= \begin{vmatrix} \myvec{i} & \myvec{j} & \myvec{k}\\ 3 & -2 & 0\\ \blank{-4} & \blank{3} & \blank{-1} \end{vmatrix} \\
-%     &= \blank{ (2-0)\myvec{i} +(0+3)\myvec{j} +(9-8)\myvec{j} = 2\myvec{i}+3\myvec{j}+\myvec{k} }. 
-% \end{align*} 
-% Compare to using the formula:
-% \begin{align*}
-% \myvec{a}\cdot\myvec{c} &= \blank{ 3\times1+((-2)\times1)+(0\times(-1))=1 }. \\
-% \myvec{a}\cdot\myvec{b} &= \blank{ 3\times(-1)+(-2)\times0+0\times4=-3 }. \end{align*} 
-% So, 
-% \begin{align*}
-%     \myvec{a}\times(\myvec{b}\times\myvec{c}) &= \blank{ \myvec{b}+3\myvec{c} = (-1+3)\myvec{i} +3\myvec{j} +(4-3)\myvec{j} }\\
-%     &= \blank{2\myvec{i}+3\myvec{j}+\myvec{k} }.     
-% \end{align*} 
-% \end{solution}
+\begin{solution}
+First calculate the vector product 
+\begin{align*}
+\myvec{b}\times\myvec{c} &= \begin{vmatrix} \myvec{i} & \myvec{j} & \myvec{k}\\ -1 & 0 & 4\\ 1 & 1 & -1 \end{vmatrix} \\
+&= \blank{ (0-4)\myvec{i} +(4-1)\myvec{j} +(-1)\myvec{k} = -4\myvec{i}+3\myvec{j}-\myvec{k} }.
+\end{align*}
+Then use this to calculate the outer vector product 
+\begin{align*}
+    \myvec{a}\times(\myvec{b}\times\myvec{c}) &= \begin{vmatrix} \myvec{i} & \myvec{j} & \myvec{k}\\ 3 & -2 & 0\\ \blank{-4} & \blank{3} & \blank{-1} \end{vmatrix} \\
+    &= \blank{ (2-0)\myvec{i} +(0+3)\myvec{j} +(9-8)\myvec{j} = 2\myvec{i}+3\myvec{j}+\myvec{k} }. 
+\end{align*} 
+Compare to using the formula:
+\begin{align*}
+\myvec{a}\cdot\myvec{c} &= \blank{ 3\times1+((-2)\times1)+(0\times(-1))=1 }. \\
+\myvec{a}\cdot\myvec{b} &= \blank{ 3\times(-1)+(-2)\times0+0\times4=-3 }. \end{align*} 
+So, 
+\begin{align*}
+    \myvec{a}\times(\myvec{b}\times\myvec{c}) &= \blank{ \myvec{b}+3\myvec{c} = (-1+3)\myvec{i} +3\myvec{j} +(4-3)\myvec{j} }\\
+    &= \blank{2\myvec{i}+3\myvec{j}+\myvec{k} }.     
+\end{align*} 
+\end{solution}
 
-% \textbf{Quadruple products:} Note that since the result of the vector triple product is a vector it can also be subject to further products \emph{e.g.}
+\textbf{Quadruple products:} Note that since the result of the vector triple product is a vector it can also be subject to further products \emph{e.g.}
 
-% The scalar quadruple product
-% \[
-% \myvec{a}\boldsymbol{\cdot}
-% \left(\myvec{b}\times(\myvec{c}\times\myvec{d})\right)
-% \]
-% and the vector quadruple product
-% \[
-% \myvec{a}\times
-% \left(\myvec{b}\times(\myvec{c}\times\myvec{d})\right).
-% \]
+The scalar quadruple product
+\[
+\myvec{a}\boldsymbol{\cdot}
+\left(\myvec{b}\times(\myvec{c}\times\myvec{d})\right)
+\]
+and the vector quadruple product
+\[
+\myvec{a}\times
+\left(\myvec{b}\times(\myvec{c}\times\myvec{d})\right).
+\]
 
-% \begin{recap}{\ref{sec:triple_prod}}
-% \item The scalar triple product
-% \[
-% [\myvec{a},\myvec{b},\myvec{c}]
-% =\myvec{a}\boldsymbol{\cdot}(\myvec{b}\times\myvec{c})
-% \]
-% gives the volume of the parallelepiped with a vertex at the origin and adjacent edges $\myvec{a}$, $\myvec{b}$, $\myvec{c}$.
-% \item It has the cyclic property
-% \[
-% [\myvec{a},\myvec{b},\myvec{c}]
-% =[\myvec{c},\myvec{a},\myvec{b}]
-% =[\myvec{b},\myvec{c},\myvec{a}]
-% \]
-% \[
-% =-[\myvec{a},\myvec{c},\myvec{b}]
-% =-[\myvec{b},\myvec{a},\myvec{c}]
-% =-[\myvec{c},\myvec{b},\myvec{a}].
-% \]
-% \item The vector triple product
-% \[
-% \myvec{a}\times(\myvec{b}\times\myvec{c})
-% \]
-% obeys the identity
-% \[
-% \myvec{a}\times(\myvec{b}\times\myvec{c})
-% =(\myvec{a}\boldsymbol{\cdot}\myvec{c})\myvec{b}
-% -(\myvec{a}\boldsymbol{\cdot}\myvec{b})\myvec{c}.
-% \]
-% \end{recap}
+\begin{recap}{\ref{sec:triple_prod}}
+\item The scalar triple product
+\[
+[\myvec{a},\myvec{b},\myvec{c}]
+=\myvec{a}\boldsymbol{\cdot}(\myvec{b}\times\myvec{c})
+\]
+gives the volume of the parallelepiped with a vertex at the origin and adjacent edges $\myvec{a}$, $\myvec{b}$, $\myvec{c}$.
+\item It has the cyclic property
+\[
+[\myvec{a},\myvec{b},\myvec{c}]
+=[\myvec{c},\myvec{a},\myvec{b}]
+=[\myvec{b},\myvec{c},\myvec{a}]
+\]
+\[
+=-[\myvec{a},\myvec{c},\myvec{b}]
+=-[\myvec{b},\myvec{a},\myvec{c}]
+=-[\myvec{c},\myvec{b},\myvec{a}].
+\]
+\item The vector triple product
+\[
+\myvec{a}\times(\myvec{b}\times\myvec{c})
+\]
+obeys the identity
+\[
+\myvec{a}\times(\myvec{b}\times\myvec{c})
+=(\myvec{a}\boldsymbol{\cdot}\myvec{c})\myvec{b}
+-(\myvec{a}\boldsymbol{\cdot}\myvec{b})\myvec{c}.
+\]
+\end{recap}
